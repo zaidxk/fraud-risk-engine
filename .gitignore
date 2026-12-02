@@ -1,0 +1,48 @@
+# Local environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+# Local data, model artifacts, and generated reports
+/data/
+/models/
+/reports/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.npy
+*.npz
+# Preserve original outputs locally; publish reviewed source-only copy
+/notebooks/exploration.ipynb
+/notebooks/*.png
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*credentials*.json
+*secret*.json
+.aws/
+.ssh/
+.codex/
+.agents/
+*.log
