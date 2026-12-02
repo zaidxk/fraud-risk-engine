@@ -43,7 +43,7 @@ Actions are recommendations returned in JSON. The application does not process p
 
 ## Run locally
 
-The existing environment was verified with Python 3.13.9. `requirements.txt` is the existing dependency snapshot; a clean installation has not been verified.
+The existing environment was verified with Python 3.13.9. `requirements.txt` matches the verified local environment, including the notebook widget dependencies; a clean installation has not been verified.
 
 ```bash
 python3 -m venv .venv
@@ -54,7 +54,7 @@ mkdir -p data models
 
 Supply an authorized local `data/creditcard.csv` with `Time`, `V1`–`V28`, `Amount`, and `Class`. Data and trained artifacts are intentionally excluded from Git. Dataset provenance and redistribution rights are not recorded in this repository.
 
-To create the model, run `notebooks/exploration.ipynb` with its working directory set to `notebooks/`, through the cell containing `joblib.dump`. The dashboard cells need `import ipywidgets as widgets`, which is missing from the saved notebook, and an installed `ipywidgets` package. Skip the two dashboard cells (`threshold_distribution` and slider setup) if that optional UI is not needed. Notebook cells after model export require the API to be running. See [reproduction notes](docs/METHODOLOGY.md).
+To create the model, run `notebooks/exploration.ipynb` with its working directory set to `notebooks/`, through the cell containing `joblib.dump`. The dashboard cells need `import ipywidgets as widgets`, which is missing from the saved notebook, and the `ipywidgets` package included in `requirements.txt`. Skip the two dashboard cells (`threshold_distribution` and slider setup) if that optional UI is not needed. Notebook cells after model export require the API to be running. See [reproduction notes](docs/METHODOLOGY.md).
 
 Once the trusted model bundle exists:
 

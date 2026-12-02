@@ -42,7 +42,7 @@ An optional dashboard models authentication cost and assumed prevention rates. T
 
 1. Use the project environment and authorized local dataset. Launch the notebook with `notebooks/` as its working directory.
 2. Run the data loading, split, model fitting, and threshold evaluation cells in order. The duplicate decision-tree experiment is retained as originally saved.
-3. Skip the optional dashboard definition/setup cells, or install ipywidgets and import it as `widgets` before those cells. The original requirements omit ipywidgets; the notebook omits that import. Jupyter UI installation is also separate from the saved dependency snapshot.
+3. Skip the optional dashboard definition/setup cells, or import ipywidgets as `widgets` before those cells. The requirements now include ipywidgets and its widget extensions; the notebook still omits that import. Jupyter UI installation is also separate from the saved dependency snapshot.
 4. Run the explicit AUTH_THRESHOLD/BLOCK_THRESHOLD policy cells, SHAP cells, and joblib export. Ensure `models/` exists. Export overwrites the model bundle, so retain a local backup if comparing versions.
 5. Start the API from the repository root. Then run notebook HTTP checks and benchmarks. Test-set evaluation can run without the API after training.
 
